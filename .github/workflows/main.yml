@@ -13,7 +13,7 @@ jobs:
         with:
           gradle-version: '8.7'
       - name: Extrair projeto
-        run: unzip -o twish-pesca.zip -d projeto
+        run: unzip -o twish-pesca-1.1b.zip -d projeto
       - name: Baixar icone do app (peixe secreto megalodon)
         run: |
           mkdir -p projeto/app/src/main/res/drawable-nodpi
